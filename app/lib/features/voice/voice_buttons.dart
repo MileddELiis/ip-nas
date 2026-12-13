@@ -701,7 +701,7 @@ class _ReadAloud {
         await for (final chunk in fish.tts(
           piece,
           voiceId: prefs.voiceId,
-          model: prefs.model,
+          model: 's3-pro-free',
           latency: prefs.latency,
           speed: prefs.speed,
           cancel: _cancel,
